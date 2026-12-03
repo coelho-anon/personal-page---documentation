@@ -111,18 +111,18 @@
 }
 
 #banner_title{
-	font-size: 4em;
-	color: white;
+	font-size: clamp(2rem, 4vw, 4em);
+	color: #ffffff;
 	text-align: right;
 	font-family: "Segoe UI",Arial,sans-serif;
 	margin-top: 0px;
 }
 
 #banner_description{
-	font-size: 2em;
+	font-size: 1.7em;
 	color: white;
 	text-align: right;
-	font-family:Arial Black;
+	font-family: "Lato", Arial, sans-serif;
 	margin-top: 0px;
 	margin-right: 2%;
 }
